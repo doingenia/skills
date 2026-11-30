@@ -27,11 +27,12 @@ git clone https://github.com/doingenia/skills.git
 mkdir -p ~/.vibe/skills
 cp -R skills/plugins/ecriture/skills/relecture-anti-ia ~/.vibe/skills/
 cp -R skills/plugins/ecriture/skills/humaniser ~/.vibe/skills/
+cp -R skills/plugins/geo/skills/diagnostic-ia ~/.vibe/skills/
 cp -R skills/plugins/geo/skills/empreinte-externe ~/.vibe/skills/
 cp -R skills/plugins/geo/skills/optimisation-geo ~/.vibe/skills/
 ```
 
-**Claude.ai et l'application Claude** : importez le zip du skill dans Réglages, section Skills, et activez l'exécution de code (Réglages, Capacités). Pour `humaniser`, testé, le zip est prêt : [humaniser.zip](https://github.com/doingenia/skills/releases/download/humaniser-v0.1.2/humaniser.zip). Pour les autres skills, zippez leur dossier :
+**Claude.ai et l'application Claude** : importez le zip du skill dans Réglages, section Skills, et activez l'exécution de code (Réglages, Capacités). Pour `humaniser` et `diagnostic-ia`, testés, le zip est prêt : [humaniser.zip](https://github.com/doingenia/skills/releases/download/humaniser-v0.1.2/humaniser.zip), [diagnostic-ia.zip](https://github.com/doingenia/skills/releases/download/diagnostic-ia-v0.1.0/diagnostic-ia.zip). Pour les autres skills, zippez leur dossier :
 
 ```
 git clone https://github.com/doingenia/skills.git
@@ -51,6 +52,7 @@ npx skills add doingenia/skills
 |---|---|---|---|---|
 | Écriture | `doingenia-ecriture` | [`relecture-anti-ia`](plugins/ecriture/skills/relecture-anti-ia/) | Relit un texte et retire les tics d'écriture qui trahissent une rédaction par IA, sans rien inventer. | [Mode d'emploi](plugins/ecriture/skills/relecture-anti-ia/README.md) |
 | Écriture | `doingenia-ecriture` | [`humaniser`](plugins/ecriture/skills/humaniser/) | Réécrit un texte écrit par une IA pour qu'il se lise comme celui d'un humain, avec un contrôle de chaque fait, structure intacte, rythme des phrases mesuré avant et après. | [Mode d'emploi](plugins/ecriture/skills/humaniser/README.md) |
+| GEO | `doingenia-geo` | [`diagnostic-ia`](plugins/geo/skills/diagnostic-ia/) | Vérifie en douze contrôles, chacun avec sa preuve, si les IA peuvent lire votre site et ce qu'elles disent de votre entreprise, sans score inventé, et indique quoi corriger en premier. | [Mode d'emploi](plugins/geo/skills/diagnostic-ia/README.md) |
 | GEO | `doingenia-geo` | [`empreinte-externe`](plugins/geo/skills/empreinte-externe/) | Relève ce que le registre, Pappers, LinkedIn, Wikidata et Google disent de votre entreprise, le compare à votre site et liste les écarts à corriger. | [Mode d'emploi](plugins/geo/skills/empreinte-externe/README.md) |
 | GEO | `doingenia-geo` | [`optimisation-geo`](plugins/geo/skills/optimisation-geo/) | Rend vos articles citables par les IA, pour le SEO et GEO et le référencement IA : ajoute en surligné le résumé, le tableau ou la FAQ qui manquent, sans réécrire l'auteur, avec contrôle mot pour mot. | [Mode d'emploi](plugins/geo/skills/optimisation-geo/README.md) |
 

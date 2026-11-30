@@ -1,7 +1,7 @@
 {
   "name": "doingenia-geo",
-  "description": "Skills GEO de Do Ingenia : relever ce que les sources tierces disent de votre entreprise, et rendre vos articles citables par les IA sans les réécrire.",
-  "version": "0.2.0",
+  "description": "Skills GEO de Do Ingenia : diagnostiquer en douze contrôles ce que les IA peuvent lire de votre site, relever ce que les sources tierces disent de votre entreprise, et rendre vos articles citables par les IA sans les réécrire.",
+  "version": "0.3.0",
   "author": {
     "name": "Do Ingenia",
     "url": "https://doingenia.com"
@@ -9,5 +9,5 @@
   "homepage": "https://doingenia.com/nos-outils/skills/",
   "repository": "https://github.com/doingenia/skills",
   "license": "CC-BY-4.0",
-  "keywords": ["geo", "ia", "entite", "e-reputation", "llm", "seo", "citabilite"]
+  "keywords": ["geo", "ia", "entite", "e-reputation", "llm", "seo", "citabilite", "diagnostic", "robots"]
 }
