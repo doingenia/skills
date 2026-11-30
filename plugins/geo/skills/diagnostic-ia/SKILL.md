@@ -106,7 +106,7 @@ Garder pour la synthèse les trois points les plus graves, dans cet ordre de pri
 
 **Si l'utilisateur a collé des réponses IA**, pour chacune :
 
-- questions sur l'entreprise : relever chaque affirmation fausse ou absente du site, avec ce que dit le site. Une affirmation qu'on ne peut ni confirmer ni contredire est « non vérifiable ici », et renvoie à `empreinte-externe` ;
+- questions sur l'entreprise : relever chaque affirmation fausse ou absente du site, avec ce que dit le site. Une affirmation qu'on ne peut ni confirmer ni contredire est « non vérifiable ici », et renvoie à `empreinte-externe`. Pour chaque erreur, noter la source que l'IA cite à l'appui (l'URL ou le nom du site) : c'est la fiche à corriger. Si la réponse collée ne donne pas ses sources, écrire « non fournie », sans deviner ;
 - questions métier : l'entreprise est-elle citée, à quel rang, et quelles sources ou quels concurrents l'IA cite à sa place.
 
 **Sinon**, donner les cinq questions prêtes à copier, avec la consigne de les poser à deux assistants au moins et de relancer le skill avec `réponses IA : …`. Partie 3 en « non testé ». Ne pas répondre à la place des IA (garde-fou 6).
@@ -125,7 +125,7 @@ Un tableau, une ligne par contrôle, quatre colonnes : Contrôle, Résultat, Pre
 
 ### 3. Ce que les IA disent
 
-Le tableau des réponses analysées (assistant, question, ce qu'il dit, ce qui est faux ou manquant), ou les cinq questions à poser.
+Le tableau des réponses analysées (assistant, question, ce qu'il dit, ce qui est faux ou manquant, source citée), ou les cinq questions à poser.
 
 ### 4. Pour aller plus loin
 

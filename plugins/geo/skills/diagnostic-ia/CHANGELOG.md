@@ -8,6 +8,7 @@
 - Noindex : à corriger sur les pages clés, à voir sur les mentions légales, CGV et politique de confidentialité.
 - Contrôles lus par le modèle : mentions légales, page de présentation, auteur et date, réponse directe, faits propres.
 - Partie « Ce que les IA disent » à partir des réponses collées par l'utilisateur. Sinon, cinq questions à poser. Le skill ne répond jamais à la place d'une IA.
+- Chaque erreur d'une IA sur l'entreprise est notée avec la source qu'elle cite, ou « non fournie ».
 - Renvoi vers `empreinte-externe`, `optimisation-geo`, `humaniser` et `relecture-anti-ia` selon les problèmes relevés.
 - Sortie dans la conversation, ou dans un fichier Markdown sur demande.
 - Testé avec Claude Code.

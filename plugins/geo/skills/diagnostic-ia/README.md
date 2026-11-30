@@ -81,7 +81,7 @@ Les contrôles 1 à 6 et 12 sont faits par un script ([scripts/controle_site.py]
 
 1. **Une synthèse** : les trois points les plus graves, chacun avec son action. L'accès bloqué passe avant l'identité floue, qui passe avant le contenu.
 2. **Le tableau des contrôles** : résultat, preuve, action concrète.
-3. **Ce que les IA disent** : si vous avez collé des réponses, chaque erreur sur l'entreprise est relevée face à ce que dit le site, et le skill note si l'entreprise est citée sur les questions métier, et qui l'est à sa place. Sinon, cinq questions prêtes à poser à deux assistants.
+3. **Ce que les IA disent** : si vous avez collé des réponses, chaque erreur sur l'entreprise est relevée face à ce que dit le site, avec la source que l'IA cite, et le skill note si l'entreprise est citée sur les questions métier, et qui l'est à sa place. Sinon, cinq questions prêtes à poser à deux assistants.
 4. **Pour aller plus loin** : le skill Do Ingenia qui répond à chaque problème relevé.
 5. **Les limites** du diagnostic.
 
