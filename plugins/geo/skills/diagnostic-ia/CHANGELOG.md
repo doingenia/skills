@@ -1,5 +1,9 @@
 # diagnostic-ia : journal des versions
 
+## Non publié
+
+- Exemple de rapport complet, pour un site fictif : `exemple/maisonverdier-exemple.fr.diagnostic-ia.md`. L'extrait du README reprend la même synthèse.
+
 ## 0.1.1
 
 - Le pied de rapport renvoie vers l'audit gratuit de Do Ingenia, avec un lien qui indique sa provenance (`utm_source=diagnostic-ia`).
