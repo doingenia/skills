@@ -23,7 +23,9 @@ npx skills add doingenia/skills
 
 Aucune clé d'API ni compte n'est nécessaire. Le script de contrôle n'utilise que Python 3 et sa bibliothèque standard. Il lui faut un accès au réseau : sans lui, le skill fait les contrôles à la main avec la lecture de pages de l'outil, et le dit dans le rapport.
 
-Testé avec Claude Code et avec Mistral Vibe. Dans Vibe, copiez le dossier du skill dans `~/.vibe/skills/` (voir le [README du dépôt](../../../../README.md#installation)).
+Dans Claude.ai ou l'application Claude : téléchargez [diagnostic-ia.zip](https://github.com/doingenia/skills/releases/download/diagnostic-ia-v0.1.0/diagnostic-ia.zip), puis importez-le dans Réglages, section Skills, avec l'exécution de code activée (Réglages, Capacités). Le bac à sable de Claude.ai bloque en général l'accès au site : le skill fait alors les contrôles à la main et le dit dans le rapport. Le test du pare-feu n'y est pas fait.
+
+Testé avec Claude Code, dans Claude.ai et avec Mistral Vibe. Dans Vibe, copiez le dossier du skill dans `~/.vibe/skills/` (voir le [README du dépôt](../../../../README.md#installation)).
 
 ## Utilisation
 

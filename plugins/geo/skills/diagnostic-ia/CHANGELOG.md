@@ -11,4 +11,4 @@
 - Chaque erreur d'une IA sur l'entreprise est notée avec la source qu'elle cite, ou « non fournie ».
 - Renvoi vers `empreinte-externe`, `optimisation-geo`, `humaniser` et `relecture-anti-ia` selon les problèmes relevés.
 - Sortie dans la conversation, ou dans un fichier Markdown sur demande.
-- Testé avec Claude Code et Mistral Vibe.
+- Testé avec Claude Code, Claude.ai (contrôles à la main, le script n'ayant pas accès au réseau) et Mistral Vibe.
