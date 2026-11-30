@@ -64,7 +64,7 @@ Lire, dans cet ordre, en s'arrêtant à six pages :
 
 Noter le statut HTTP de chaque page. Une page introuvable est notée dans les limites.
 
-**Script de contrôle d'abord.** Lancer `python3 scripts/controle_site.py <url> <chemin de la page de présentation> <chemin des mentions légales> <chemin d'un article>`. Il fait les contrôles 1 à 6 et 12 et rend chaque résultat avec sa preuve. Il relit aussi l'accueil sous le nom de trois robots de recherche IA, pour le contrôle 1. Reprendre ses résultats tels quels. S'il sort avec le code 2 (site injoignable), l'environnement n'a sans doute pas accès au réseau : faire ces contrôles à la main avec les outils de lecture de page, et le dire dans les limites.
+**Script de contrôle d'abord.** Lancer `python3 <dossier du skill>/scripts/controle_site.py <url> <chemin de la page de présentation> <chemin des mentions légales> <chemin d'un article>`. Il fait les contrôles 1 à 6 et 12 et rend chaque résultat avec sa preuve. Il relit aussi l'accueil sous le nom de trois robots de recherche IA, pour le contrôle 1. Reprendre ses résultats tels quels. S'il sort avec le code 2 (site injoignable), l'environnement n'a sans doute pas accès au réseau : faire ces contrôles à la main avec les outils de lecture de page, et le dire dans les limites.
 
 **Lecture sans JavaScript.** Les robots des IA lisent pour la plupart le HTML tel que le serveur l'envoie. À la main, lire chaque page avec un outil qui ne fait pas tourner le JavaScript (lecture de page brute, `curl`). Si l'outil disponible rend le JavaScript, le dire dans les limites et passer le contrôle 3 en « non testé ».
 

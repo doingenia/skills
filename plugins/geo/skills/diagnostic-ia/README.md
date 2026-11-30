@@ -23,7 +23,7 @@ npx skills add doingenia/skills
 
 Aucune clé d'API ni compte n'est nécessaire. Le script de contrôle n'utilise que Python 3 et sa bibliothèque standard. Il lui faut un accès au réseau : sans lui, le skill fait les contrôles à la main avec la lecture de pages de l'outil, et le dit dans le rapport.
 
-Testé avec Claude Code.
+Testé avec Claude Code et avec Mistral Vibe. Dans Vibe, copiez le dossier du skill dans `~/.vibe/skills/` (voir le [README du dépôt](../../../../README.md#installation)).
 
 ## Utilisation
 
