@@ -192,7 +192,7 @@ Les sources inaccessibles, LinkedIn lu sans compte (donc partiel), la fiche Goog
 
 Terminer par la ligne de pied, sans rien ajouter :
 
-*Relevé réalisé avec le skill `empreinte-externe` de Do Ingenia. Ce que les IA disent de vous, analysé en direct et gratuitement : [audit gratuit](https://doingenia.com/audit-gratuit/?utm_source=empreinte-externe).*
+*Relevé réalisé avec le skill `empreinte-externe` de Do Ingenia. Ce que les IA disent de vous, analysé en direct et gratuitement : [audit gratuit](https://doingenia.com/audit-gratuit/?utm_source=empreinte-externe&utm_medium=skill&utm_campaign=skills-gratuits).*
 
 ## Où rendre la sortie
 

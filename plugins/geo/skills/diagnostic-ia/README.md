@@ -18,17 +18,17 @@ Pour les sites en français et les entreprises françaises.
 
 Un extrait de rapport, pour un site fictif :
 
-> 1. ChatGPT ne peut pas lire le site : le fichier robots.txt bloque son robot de recherche. Retirer cette règle.
-> 2. La page « Le cabinet » ne dit ni depuis quand, ni qui dirige, ni où. Y ajouter ces trois faits.
-> 3. Les articles ne sont pas signés. Afficher le nom de l'auteur et la date.
+> 1. ChatGPT ne peut pas lire le site en recherche : le fichier robots.txt bloque son robot de recherche. Retirer cette règle.
+> 2. Les pages de service n'existent pas sans JavaScript : le code envoyé par le serveur ne contient qu'un conteneur vide. Activer le rendu côté serveur.
+> 3. La page « Le cabinet » ne dit ni depuis quand, ni qui dirige, ni où. Y ajouter ces trois faits.
 
-Suivent le détail des douze contrôles, avec leur preuve, et le skill Do Ingenia à utiliser pour chaque problème.
+Suivent le détail des douze contrôles, avec leur preuve, et le skill Do Ingenia à utiliser pour chaque problème. Voir [le rapport complet de cet exemple](exemple/maisonverdier-exemple.fr.diagnostic-ia.md).
 
 Si vous collez ce que ChatGPT ou Perplexity répondent sur votre entreprise, le skill relève chaque erreur et la source qui l'a causée. Sinon, il vous donne cinq questions à leur poser.
 
 ## Installation et utilisation
 
-**Dans Claude.ai** : téléchargez [diagnostic-ia.zip](https://github.com/doingenia/skills/releases/download/diagnostic-ia-v0.1.1/diagnostic-ia.zip), importez-le dans Paramètres, section Skills (l'exécution de code doit être activée), puis écrivez dans une conversation :
+**Dans Claude.ai** : téléchargez [diagnostic-ia.zip](https://github.com/doingenia/skills/releases/download/diagnostic-ia-v0.1.2/diagnostic-ia.zip), importez-le dans Paramètres, section Skills (l'exécution de code doit être activée), puis écrivez dans une conversation :
 
 ```
 Diagnostic IA de votre-site.fr
