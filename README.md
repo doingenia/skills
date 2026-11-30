@@ -10,6 +10,18 @@ Les moteurs de réponse IA citent ce qu'ils ne peuvent pas inventer : le vécu t
 
 Ce sont des méthodes que nous utilisons chez Do Ingenia avec nos clients, adaptées pour fonctionner seules.
 
+## Les skills
+
+| Famille | Plugin | Skill | Ce qu'il fait | Documentation |
+|---|---|---|---|---|
+| Écriture | `doingenia-ecriture` | [`relecture-anti-ia`](plugins/ecriture/skills/relecture-anti-ia/) | Relit un texte et retire les tics d'écriture qui trahissent une rédaction par IA, sans rien inventer. | [Mode d'emploi](plugins/ecriture/skills/relecture-anti-ia/README.md) |
+| Écriture | `doingenia-ecriture` | [`humaniser`](plugins/ecriture/skills/humaniser/) | Réécrit un texte écrit par une IA pour qu'il se lise comme celui d'un humain, avec un contrôle de chaque fait, structure intacte, rythme des phrases mesuré avant et après. | [Mode d'emploi](plugins/ecriture/skills/humaniser/README.md) |
+| GEO | `doingenia-geo` | [`diagnostic-ia`](plugins/geo/skills/diagnostic-ia/) | Vérifie en douze contrôles, chacun avec sa preuve, si les IA peuvent lire votre site et ce qu'elles disent de votre entreprise, sans score inventé, et indique quoi corriger en premier. | [Mode d'emploi](plugins/geo/skills/diagnostic-ia/README.md) |
+| GEO | `doingenia-geo` | [`empreinte-externe`](plugins/geo/skills/empreinte-externe/) | Relève ce que le registre, Pappers, LinkedIn, Wikidata et Google disent de votre entreprise, le compare à votre site et liste les écarts à corriger. | [Mode d'emploi](plugins/geo/skills/empreinte-externe/README.md) |
+| GEO | `doingenia-geo` | [`optimisation-geo`](plugins/geo/skills/optimisation-geo/) | Rend vos articles citables par les IA, pour le SEO et GEO et le référencement IA : ajoute en surligné le résumé, le tableau ou la FAQ qui manquent, sans réécrire l'auteur, avec contrôle mot pour mot. | [Mode d'emploi](plugins/geo/skills/optimisation-geo/README.md) |
+
+D'autres skills arrivent : expertise (interview d'expert, capitalisation) et de nouveaux outils GEO. Le détail de chaque skill est sur [doingenia.com/nos-outils/skills](https://doingenia.com/nos-outils/skills/).
+
 ## Installation
 
 **Claude Code, sous forme de plugins** (une famille de skills par plugin) :
@@ -45,18 +57,6 @@ zip -r optimisation-geo.zip optimisation-geo
 ```
 npx skills add doingenia/skills
 ```
-
-## Les skills
-
-| Famille | Plugin | Skill | Ce qu'il fait | Documentation |
-|---|---|---|---|---|
-| Écriture | `doingenia-ecriture` | [`relecture-anti-ia`](plugins/ecriture/skills/relecture-anti-ia/) | Relit un texte et retire les tics d'écriture qui trahissent une rédaction par IA, sans rien inventer. | [Mode d'emploi](plugins/ecriture/skills/relecture-anti-ia/README.md) |
-| Écriture | `doingenia-ecriture` | [`humaniser`](plugins/ecriture/skills/humaniser/) | Réécrit un texte écrit par une IA pour qu'il se lise comme celui d'un humain, avec un contrôle de chaque fait, structure intacte, rythme des phrases mesuré avant et après. | [Mode d'emploi](plugins/ecriture/skills/humaniser/README.md) |
-| GEO | `doingenia-geo` | [`diagnostic-ia`](plugins/geo/skills/diagnostic-ia/) | Vérifie en douze contrôles, chacun avec sa preuve, si les IA peuvent lire votre site et ce qu'elles disent de votre entreprise, sans score inventé, et indique quoi corriger en premier. | [Mode d'emploi](plugins/geo/skills/diagnostic-ia/README.md) |
-| GEO | `doingenia-geo` | [`empreinte-externe`](plugins/geo/skills/empreinte-externe/) | Relève ce que le registre, Pappers, LinkedIn, Wikidata et Google disent de votre entreprise, le compare à votre site et liste les écarts à corriger. | [Mode d'emploi](plugins/geo/skills/empreinte-externe/README.md) |
-| GEO | `doingenia-geo` | [`optimisation-geo`](plugins/geo/skills/optimisation-geo/) | Rend vos articles citables par les IA, pour le SEO et GEO et le référencement IA : ajoute en surligné le résumé, le tableau ou la FAQ qui manquent, sans réécrire l'auteur, avec contrôle mot pour mot. | [Mode d'emploi](plugins/geo/skills/optimisation-geo/README.md) |
-
-D'autres skills arrivent : expertise (interview d'expert, capitalisation) et de nouveaux outils GEO. Le détail de chaque skill est sur [doingenia.com/nos-outils/skills](https://doingenia.com/nos-outils/skills/).
 
 ## La philosophie
 
