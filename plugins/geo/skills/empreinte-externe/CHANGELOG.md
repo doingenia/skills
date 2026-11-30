@@ -2,7 +2,7 @@
 
 ## 0.2.0
 
-- Ligne de pied en fin de relevé, avec un lien vers doingenia.com qui indique sa provenance (`utm_source=empreinte-externe`).
+- Ligne de pied en fin de relevé, avec un lien vers l'audit gratuit de Do Ingenia qui indique sa provenance (`utm_source=empreinte-externe`).
 
 ## 0.1.0
 

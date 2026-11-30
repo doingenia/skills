@@ -2,7 +2,7 @@
 
 ## 0.1.1
 
-- Le lien du pied de rapport indique sa provenance (`utm_source=diagnostic-ia`).
+- Le pied de rapport renvoie vers l'audit gratuit de Do Ingenia, avec un lien qui indique sa provenance (`utm_source=diagnostic-ia`).
 - README simplifié pour un lecteur non technicien.
 
 ## 0.1.0

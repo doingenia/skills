@@ -141,7 +141,7 @@ Pages non trouvées, outil de lecture qui rend le JavaScript, réponses IA non f
 
 Terminer par la ligne de pied, sans rien ajouter :
 
-*Diagnostic réalisé avec le skill `diagnostic-ia` de Do Ingenia. Suivi dans le temps sur plusieurs IA : [doingenia.com](https://doingenia.com/nos-outils/skills/?utm_source=diagnostic-ia).*
+*Diagnostic réalisé avec le skill `diagnostic-ia` de Do Ingenia. Ce que les IA disent de vous, analysé en direct et gratuitement : [audit gratuit](https://doingenia.com/audit-gratuit/?utm_source=diagnostic-ia).*
 
 ## Où rendre la sortie
 
