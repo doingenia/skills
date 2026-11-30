@@ -1,29 +1,59 @@
 # optimisation-geo
 
-**Optimisation GEO : rendez vos articles citables par les IA.** Donnez un article, en ligne ou encore brouillon : le skill relève ce qui manque à sa forme pour qu'une IA puisse en reprendre un passage, et l'ajoute en surligné, à partir de ce que l'article dit déjà. Il sert le SEO et GEO aussi bien que le référencement IA.
+Vos articles sont bons, mais les IA ne les citent pas ? Souvent, c'est une question de forme : il manque un résumé en tête, un tableau, une FAQ. Le skill repère ce qui manque et l'ajoute, en surligné, à partir de ce que votre article dit déjà.
 
-Il ne réécrit aucune phrase, n'ajoute aucun fait, et un script contrôle le résultat mot pour mot.
+Il ne réécrit aucune de vos phrases et n'ajoute aucun fait. Un contrôle le vérifie mot pour mot.
 
-## Installation
+## Ce que vous obtenez
 
-Dans Claude Code :
+Votre article, avec les ajouts surlignés pour que vous les voyiez d'un coup d'œil. Par exemple, en tête d'un article fictif sur la pompe à chaleur :
+
+> ==**En bref** : une pompe à chaleur air-eau coûte de 10 000 à 16 000 €, pose comprise. Renseignez-vous sur les aides disponibles avant de signer.==
+
+Le skill ajoute seulement ce qui manque, et seulement si l'article le permet :
+
+- **un résumé en tête**, que les IA reprennent volontiers ;
+- **un tableau**, tiré des chiffres déjà présents dans l'article ;
+- **une FAQ**, avec de vraies questions de vos clients ou trouvées sur le web, auxquelles l'article répond déjà.
+
+Il vous propose aussi un meilleur titre et vous signale les passages trop vagues. Vous relisez, puis vous publiez.
+
+## Installation et utilisation
+
+**Dans Claude Code** :
 
 ```
 /plugin marketplace add doingenia/skills
 /plugin install doingenia-geo@doingenia-skills
 ```
 
-Ou, avec tout outil compatible avec les Agent Skills :
+Puis donnez une adresse, un fichier ou un texte collé :
 
 ```
-npx skills add doingenia/skills
+Rends cet article citable par les IA : https://exemple.fr/blog/mon-article
 ```
 
-Dans Mistral Vibe, copiez ce dossier dans `~/.vibe/skills/` (voir le [README du dépôt](../../../../README.md#installation)).
+**Dans Mistral Vibe ou un autre outil** : voir le [README du dépôt](../../../../README.md#installation).
 
-Aucune clé d'API ni compte n'est nécessaire. Le skill utilise la recherche web de l'outil qui l'exécute et deux scripts Python, sans dépendance : il faut donc un outil qui peut lancer Python et écrire des fichiers. Sans cela, il donne les ajouts à insérer et indique que le contrôle n'a pas été fait.
+Aucun compte ni clé d'API n'est nécessaire. Lancé sans article, le skill affiche son aide.
 
-## Utilisation
+## Ce que le skill ne fait pas
+
+- **Il ne promet aucune citation.** Il rend un article citable, ce qui ne veut pas dire cité.
+- **Il ne réécrit rien.** Aucune phrase, aucun titre, même pour une faute : il la signale.
+- **Il n'ajoute aucun fait.** Le contrôle refuse tout nombre absent de l'article. Ce qui manque au fond est signalé, à vous de l'apporter.
+- **Il ne publie rien** et ne pose pas de données structurées.
+- **Il ne mesure pas** ce que les IA disent de vous.
+- **Il ne couvre que le français** pour l'instant.
+
+Le contrôle a ses limites : il vérifie que votre texte est intact et que les chiffres des ajouts viennent de l'article, pas que les ajouts sont justes. La relecture reste la vôtre.
+
+## Pour les techniciens
+
+<details>
+<summary>Options, détail de la sortie, origine des questions, études et environnements testés</summary>
+
+### Utilisation détaillée
 
 Donnez une adresse, un fichier ou un texte collé :
 
@@ -41,7 +71,7 @@ Testé avec Claude Code, sur des URL et des fichiers, et dans Mistral Vibe, sur 
 
 Lancé sans article, le skill affiche son aide. Pour l'afficher à tout moment : `optimisation-geo aide`.
 
-## Options
+### Options
 
 À écrire en langage courant dans votre demande.
 
@@ -52,7 +82,7 @@ Lancé sans article, le skill affiche son aide. Pour l'afficher à tout moment :
 | `diagnostic seul` | Le relevé, les propositions et les signalements, sans ajout. |
 | `en fichier` | Le diagnostic est aussi écrit dans un fichier `.md`. |
 
-## Ce que vous obtenez
+### La sortie en détail
 
 1. **Un relevé de la forme** : résumé en tête, tableau, FAQ, H2 en question, titre, sources. Si tout y est, le skill dit qu'il n'y a rien à ajouter.
 2. **Des ajouts surlignés** `==…==`, seulement s'ils manquent et si le contenu s'y prête : un résumé `**En bref** : …`, un tableau tiré des données de l'article, une FAQ de questions réelles auxquelles l'article répond déjà. Ils sont limités à 20 % des mots de l'article.
@@ -62,11 +92,11 @@ Lancé sans article, le skill affiche son aide. Pour l'afficher à tout moment :
 
 L'article avec ajouts est écrit dans `<nom>.optimisation-geo.md`, à côté de `<nom>.original.md`. Votre fichier et votre page en ligne ne sont jamais modifiés. Vous relisez, puis retirez les `==`.
 
-## D'où viennent les questions de la FAQ
+### D'où viennent les questions de la FAQ
 
 De vous, ou d'une recherche web faite pendant l'exécution, avec le lien de chaque question. Une question non trouvée ne s'invente pas : sans questions réelles, pas de FAQ. La recherche porte sur le sujet, jamais sur des passages de votre brouillon.
 
-## Ce que disent les études
+### Ce que disent les études
 
 Ces éléments sont plus fréquents sur les pages citées. Ce sont des **corrélations**, pas des causes.
 
@@ -74,16 +104,11 @@ Dans l'[étude de SISTRIX](https://www.sistrix.com/blog/citation-worthiness-stud
 
 Le détail, les liens et les limites de chaque étude sont dans [references/etudes.md](references/etudes.md).
 
-## Ce que le skill ne fait pas
+### Installation et tests
 
-- **Il ne promet aucune citation.** Il rend un article citable, ce qui ne veut pas dire cité.
-- **Il ne réécrit rien.** Aucune phrase, aucun titre, même pour une faute : il la signale.
-- **Il n'ajoute aucun fait.** Le contrôle refuse tout nombre absent de l'article. Ce qui manque au fond est signalé, à vous de l'apporter.
-- **Il ne publie rien** et ne pose pas de données structurées.
-- **Il ne mesure pas** ce que les IA disent de vous.
-- **Il ne couvre que le français** pour l'instant.
+Installation par Agent Skills : `npx skills add doingenia/skills`. Le skill utilise la recherche web de l'outil qui l'exécute et deux scripts Python, sans dépendance : il faut un outil qui peut lancer Python et écrire des fichiers. Sans cela, il donne les ajouts à insérer et indique que le contrôle n'a pas été fait.
 
-Le contrôle a ses limites : il vérifie que votre texte est intact et que les chiffres des ajouts viennent de l'article, pas que les ajouts sont justes. La relecture reste la vôtre.
+</details>
 
 ## Versions
 
