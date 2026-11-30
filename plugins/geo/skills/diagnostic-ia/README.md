@@ -28,7 +28,7 @@ Si vous collez ce que ChatGPT ou Perplexity répondent sur votre entreprise, le 
 
 ## Installation et utilisation
 
-**Dans Claude.ai** : téléchargez [diagnostic-ia.zip](https://github.com/doingenia/skills/releases/download/diagnostic-ia-v0.1.1/diagnostic-ia.zip), importez-le dans Paramètres, section Skills (l'exécution de code doit être activée), puis écrivez dans une conversation :
+**Dans Claude.ai** : téléchargez [diagnostic-ia.zip](https://github.com/doingenia/skills/releases/download/diagnostic-ia-v0.1.2/diagnostic-ia.zip), importez-le dans Paramètres, section Skills (l'exécution de code doit être activée), puis écrivez dans une conversation :
 
 ```
 Diagnostic IA de votre-site.fr

@@ -61,4 +61,4 @@ reponses_ia: oui
 
 ---
 
-*Diagnostic réalisé avec le skill `diagnostic-ia` de Do Ingenia. Ce que les IA disent de vous, analysé en direct et gratuitement : [audit gratuit](https://doingenia.com/audit-gratuit/?utm_source=diagnostic-ia).*
+*Diagnostic réalisé avec le skill `diagnostic-ia` de Do Ingenia. Ce que les IA disent de vous, analysé en direct et gratuitement : [audit gratuit](https://doingenia.com/audit-gratuit/?utm_source=diagnostic-ia&utm_medium=skill&utm_campaign=skills-gratuits).*

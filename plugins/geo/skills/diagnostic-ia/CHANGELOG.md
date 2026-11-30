@@ -1,7 +1,8 @@
 # diagnostic-ia : journal des versions
 
-## Non publié
+## 0.1.2
 
+- Le lien du pied de rapport précise aussi le support et la campagne (`utm_medium=skill`, `utm_campaign=skills-gratuits`), pour que Google Analytics et Matomo rangent ces visites correctement.
 - Exemple de rapport complet, pour un site fictif : `exemple/maisonverdier-exemple.fr.diagnostic-ia.md`. L'extrait du README reprend la même synthèse.
 
 ## 0.1.1

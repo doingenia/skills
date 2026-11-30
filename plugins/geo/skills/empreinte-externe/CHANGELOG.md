@@ -1,5 +1,9 @@
 # empreinte-externe : journal des versions
 
+## 0.2.1
+
+- Le lien de la ligne de pied précise aussi le support et la campagne (`utm_medium=skill`, `utm_campaign=skills-gratuits`), pour que Google Analytics et Matomo rangent ces visites correctement.
+
 ## 0.2.0
 
 - Ligne de pied en fin de relevé, avec un lien vers l'audit gratuit de Do Ingenia qui indique sa provenance (`utm_source=empreinte-externe`).

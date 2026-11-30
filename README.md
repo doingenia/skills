@@ -44,7 +44,7 @@ cp -R skills/plugins/geo/skills/empreinte-externe ~/.vibe/skills/
 cp -R skills/plugins/geo/skills/optimisation-geo ~/.vibe/skills/
 ```
 
-**Claude.ai et l'application Claude** : importez le zip du skill dans Réglages, section Skills, et activez l'exécution de code (Réglages, Capacités). Pour `humaniser` et `diagnostic-ia`, testés, le zip est prêt : [humaniser.zip](https://github.com/doingenia/skills/releases/download/humaniser-v0.1.2/humaniser.zip), [diagnostic-ia.zip](https://github.com/doingenia/skills/releases/download/diagnostic-ia-v0.1.1/diagnostic-ia.zip). Pour les autres skills, zippez leur dossier :
+**Claude.ai et l'application Claude** : importez le zip du skill dans Réglages, section Skills, et activez l'exécution de code (Réglages, Capacités). Pour `humaniser` et `diagnostic-ia`, testés, le zip est prêt : [humaniser.zip](https://github.com/doingenia/skills/releases/download/humaniser-v0.1.2/humaniser.zip), [diagnostic-ia.zip](https://github.com/doingenia/skills/releases/download/diagnostic-ia-v0.1.2/diagnostic-ia.zip). Pour les autres skills, zippez leur dossier :
 
 ```
 git clone https://github.com/doingenia/skills.git
