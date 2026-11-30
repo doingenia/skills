@@ -90,7 +90,7 @@ Noter le statut HTTP de chaque page. Une page introuvable est notée dans les li
 
 9. **Auteur et date visibles** sur les articles ou pages lus : un nom d'auteur et une date de publication ou de mise à jour. OK si une personne et une date sont visibles dans la page. À voir si l'auteur ou la date ne figurent que dans les métadonnées (JSON-LD, balises meta), ou si l'auteur est l'entreprise et non une personne, avec renvoi à `optimisation-geo`. À corriger s'il n'y a ni auteur ni date, nulle part. Sans article sur le site, « non applicable ».
 10. **Réponse directe.** Au moins une page lue répond à une question métier dans ses premières lignes (résumé en tête, définition, FAQ). Sinon « à voir », avec renvoi à `optimisation-geo`.
-11. **Faits propres.** Au moins une page lue contient un chiffre, un cas ou un exemple qui vient de l'entreprise et qu'une IA ne trouverait pas ailleurs. Sinon « à voir » : c'est ce que les IA citent le plus volontiers et ce qui manque le plus souvent.
+11. **Faits propres.** Au moins une page lue contient un chiffre, un cas ou un exemple qui vient de l'entreprise et qu'une IA ne trouverait pas ailleurs. Un chiffre général sur le marché, le secteur ou la réglementation ne compte pas : seul compte ce qui vient de l'activité de l'entreprise (ses clients, ses cas, ses délais, ses prix). Sinon « à voir » : c'est ce que les IA citent le plus volontiers et ce qui manque le plus souvent.
 12. **llms.txt.** Présent ou absent à `/llms.txt`. Toujours « à voir » au plus, jamais « à corriger » : aucun moteur majeur n'a confirmé s'en servir. Le dire en une phrase.
 
 ### 3. Classer
