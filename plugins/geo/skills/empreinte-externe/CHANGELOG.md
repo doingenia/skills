@@ -1,5 +1,9 @@
 # empreinte-externe : journal des versions
 
+## 0.2.0
+
+- Ligne de pied en fin de relevé, avec un lien vers doingenia.com qui indique sa provenance (`utm_source=empreinte-externe`).
+
 ## 0.1.0
 
 - Première version : relevé d'identité d'une entreprise française dans le site, le registre de l'État, Pappers, LinkedIn, Wikidata, Wikipedia et la fiche Google.

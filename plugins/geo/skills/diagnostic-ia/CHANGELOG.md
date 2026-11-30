@@ -1,5 +1,10 @@
 # diagnostic-ia : journal des versions
 
+## 0.1.1
+
+- Le lien du pied de rapport indique sa provenance (`utm_source=diagnostic-ia`).
+- README simplifié pour un lecteur non technicien.
+
 ## 0.1.0
 
 - Première version : diagnostic de la visibilité d'un site français dans les moteurs de réponse IA, en douze contrôles notés OK, à corriger ou à voir, chacun avec sa preuve. Pas de score global.

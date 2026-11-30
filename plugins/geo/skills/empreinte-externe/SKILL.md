@@ -190,6 +190,10 @@ Seulement si l'option « réponses IA » est utilisée. Un tableau : l'affirmati
 
 Les sources inaccessibles, LinkedIn lu sans compte (donc partiel), la fiche Google vue par la recherche web (donc partielle), tout fait non vérifiable. Si l'outil de lecture ne renvoie qu'un résumé des pages et des réponses d'API, le dire : les valeurs sont celles du résumé. Une ligne par limite.
 
+Terminer par la ligne de pied, sans rien ajouter :
+
+*Relevé réalisé avec le skill `empreinte-externe` de Do Ingenia. Méthodes et accompagnement : [doingenia.com](https://doingenia.com/nos-outils/skills/?utm_source=empreinte-externe).*
+
 ## Où rendre la sortie
 
 - **Par défaut** : dans la conversation, les cinq parties l'une après l'autre.
