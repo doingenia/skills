@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Skills Claude de Do Ingenia : extraire l'expertise, la rendre citable par les IA, vérifier ce que les sources tierces disent de vous.",
-    "version": "0.6.0"
+    "version": "0.6.1"
   },
   "plugins": [
     {
@@ -27,14 +27,14 @@
       "name": "doingenia-geo",
       "source": "./plugins/geo",
       "description": "Skills GEO : diagnostiquer en douze contrôles ce que les IA peuvent lire de votre site, relever ce que les sources tierces disent de votre entreprise, et rendre vos articles citables par les IA sans les réécrire.",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "author": {
         "name": "Do Ingenia",
         "url": "https://doingenia.com"
       },
       "homepage": "https://doingenia.com/nos-outils/skills/",
       "repository": "https://github.com/doingenia/skills",
-      "license": "CC-BY-4.0",
+      "license": "CC-BY-4.0 AND MIT",
       "keywords": ["geo", "ia", "entite", "e-reputation", "llm", "seo", "citabilite", "diagnostic", "robots"]
     }
   ]

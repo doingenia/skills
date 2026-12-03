@@ -1,5 +1,10 @@
 # diagnostic-ia : journal des versions
 
+## 0.1.3
+
+- Dans le plugin Claude Code, le script est appelé par `${CLAUDE_PLUGIN_ROOT}/skills/diagnostic-ia/scripts/`. Ailleurs (Claude.ai, Mistral Vibe), il reste pris dans le dossier `scripts/` à côté du `SKILL.md`.
+- Retrait d'un fichier Python compilé (`__pycache__`) publié par erreur.
+
 ## 0.1.2
 
 - Le lien du pied de rapport précise aussi le support et la campagne (`utm_medium=skill`, `utm_campaign=skills-gratuits`), pour que Google Analytics et Matomo rangent ces visites correctement.

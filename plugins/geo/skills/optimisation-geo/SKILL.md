@@ -49,9 +49,9 @@ Exemple : `Optimise cet article pour le GEO : https://exemple.fr/blog/mon-articl
 
 ### 1. Obtenir l'article sans le reformuler
 
-Le contrôle compare le résultat à cette copie : si elle est fausse, le contrôle ne vaut rien. Créer dans le dossier de travail `<nom>.original.md`, où `<nom>` vient du nom du fichier, de la fin de l'URL ou du titre, en minuscules et tirets. Les scripts sont dans le dossier `scripts/`, à côté de ce `SKILL.md`.
+Le contrôle compare le résultat à cette copie : si elle est fausse, le contrôle ne vaut rien. Créer dans le dossier de travail `<nom>.original.md`, où `<nom>` vient du nom du fichier, de la fin de l'URL ou du titre, en minuscules et tirets. Les scripts sont dans le dossier `scripts/`, à côté de ce `SKILL.md`. Dans le plugin Claude Code, ce dossier est `${CLAUDE_PLUGIN_ROOT}/skills/optimisation-geo/scripts/`. Ailleurs (Claude.ai, Mistral Vibe), la variable n'existe pas : prendre le dossier `scripts/` à côté de ce `SKILL.md`.
 
-- **URL** : `python3 <dossier du skill>/scripts/lire_article.py "<url>" -o <nom>.original.md`. Le script donne aussi le titre de la page et ses dates, et liste les titres de la page qu'il n'a pas repris : ce sont en général des titres de menu ou d'articles similaires, mais si l'un appartient à l'article, le dire et demander le texte. Vérifier que le début et la fin correspondent bien à l'article, sans menu ni bloc d'articles similaires. Si ce n'est pas le cas, le dire et demander le texte. Ne pas retoucher le fichier à la main pour en retirer autre chose que ces restes de page, et le dire si on le fait.
+- **URL** : `python3 ${CLAUDE_PLUGIN_ROOT}/skills/optimisation-geo/scripts/lire_article.py "<url>" -o <nom>.original.md`. Le script donne aussi le titre de la page et ses dates, et liste les titres de la page qu'il n'a pas repris : ce sont en général des titres de menu ou d'articles similaires, mais si l'un appartient à l'article, le dire et demander le texte. Vérifier que le début et la fin correspondent bien à l'article, sans menu ni bloc d'articles similaires. Si ce n'est pas le cas, le dire et demander le texte. Ne pas retoucher le fichier à la main pour en retirer autre chose que ces restes de page, et le dire si on le fait.
 - **Fichier** : le copier tel quel en `<nom>.original.md`. Le fichier de l'utilisateur n'est jamais modifié.
 - **Texte collé** : l'écrire tel quel. S'il n'a aucun titre, ne pas en créer : le signaler.
 
@@ -61,7 +61,7 @@ Moins de 300 mots : s'arrêter et dire que le contenu est trop court pour être 
 
 ### 2. Relever la forme
 
-`python3 <dossier du skill>/scripts/controle_ajouts.py --releve <nom>.original.md`
+`python3 ${CLAUDE_PLUGIN_ROOT}/skills/optimisation-geo/scripts/controle_ajouts.py --releve <nom>.original.md`
 
 Le script donne les décomptes (mots, titres, tableaux, liens, années, débuts de section à relire). Lire ensuite l'article en entier et juger ce que le script ne peut pas voir :
 
@@ -138,7 +138,7 @@ Citer chaque passage tel quel, avec ce qui pose problème. Pas de reformulation 
 
 ### 7. Contrôler
 
-`python3 <dossier du skill>/scripts/controle_ajouts.py <nom>.original.md <nom>.optimisation-geo.md`
+`python3 ${CLAUDE_PLUGIN_ROOT}/skills/optimisation-geo/scripts/controle_ajouts.py <nom>.original.md <nom>.optimisation-geo.md`
 
 - **Code 0, réussi** : continuer. Lire les éventuels mots marqués « À VÉRIFIER » : un nom absent de l'article est à retirer de l'ajout.
 - **Code 1, échec** : si le problème est dans vos ajouts ou votre copie, repartir de `<nom>.original.md`, refaire l'insertion, relancer. Deux essais au plus.

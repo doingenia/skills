@@ -3,3 +3,6 @@
 .env.*
 *.log
 liste-interdite*.txt
+__pycache__/
+*.pyc
+plugins/*/evals/results/
