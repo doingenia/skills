@@ -47,7 +47,7 @@ Chaque skill accepte aussi « aide » pour afficher ses options, et « en fichie
 
 ## Vos données
 
-Le plugin ne collecte aucune donnée, ne garde rien d'une utilisation à l'autre et n'envoie rien à Do Ingenia. Il n'a ni compte, ni clé d'API, ni mesure d'audience. Il ne transmet aux sites et services publics que les requêtes décrites ci-dessous, pour les lire.
+Le plugin ne collecte aucune donnée, ne garde rien d'une utilisation à l'autre et n'envoie rien à Do Ingenia. Il n'a ni compte, ni clé d'API, ni mesure d'audience. Il ne transmet aux sites et services publics que les requêtes décrites ci-dessous, pour les lire. Le détail est dans notre [politique de confidentialité des skills](https://doingenia.com/nos-outils/skills/confidentialite/).
 
 Ce qu'il lit :
 
