@@ -35,7 +35,7 @@ jobs:
           LISTE="$RUNNER_TEMP/liste-interdite.txt"
           printf '%s\n' "$LISTE_INTERDITE" | sed '/^[[:space:]]*$/d' > "$LISTE"
           while IFS= read -r terme; do echo "::add-mask::$terme"; done < "$LISTE"
-          if git grep -l -i -w -F -f "$LISTE" -- . ; then
+          if git grep -I -l -i -w -F -f "$LISTE" -- . ; then
             echo "::error::Les fichiers ci-dessus contiennent un terme de la liste interdite. Vérifiez-les en local avec scripts/verifier-liste-interdite.sh."
             exit 1
           fi
